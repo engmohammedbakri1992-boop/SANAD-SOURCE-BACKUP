@@ -1,0 +1,8 @@
+// Copy to android-sanad/app/src/main/java/app/rork/p2dsiheyji1b9by4wsgetk/Config.kt
+// and fill in your values. Do NOT commit the real file.
+package app.rork.p2dsiheyji1b9by4wsgetk
+
+object Config {
+    const val EXPO_PUBLIC_SUPABASE_URL = "https://YOUR-PROJECT-REF.supabase.co"
+    const val EXPO_PUBLIC_SUPABASE_ANON_KEY = "your-supabase-publishable-or-anon-key"
+}

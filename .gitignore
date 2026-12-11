@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+node_modules/
+.gradle/
+build/
+local.properties
+*.keystore
+*.jks
+*.apk
+*.aab
+.idea/
+.DS_Store
+android-sanad/app/src/main/java/**/Config.kt
